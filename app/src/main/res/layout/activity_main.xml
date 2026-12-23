@@ -8,7 +8,7 @@
     android:layout_height="match_parent"
     android:background="@color/bg_screen">
 
-    <!-- Верхняя панель: градиент + название -->
+
     <com.google.android.material.appbar.AppBarLayout
         android:id="@+id/appBar"
         android:layout_width="match_parent"
@@ -54,7 +54,6 @@
         </LinearLayout>
     </com.google.android.material.appbar.AppBarLayout>
 
-    <!-- Список -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvNotes"
         android:layout_width="match_parent"
@@ -66,7 +65,6 @@
         android:paddingBottom="100dp"
         app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
 
-    <!-- Заглушка «пусто» -->
     <LinearLayout
         android:id="@+id/emptyView"
         android:layout_width="wrap_content"
@@ -94,7 +92,6 @@
             android:textSize="15sp"/>
     </LinearLayout>
 
-    <!-- Плавающая кнопка «+» -->
     <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/fabAdd"
         android:layout_width="wrap_content"

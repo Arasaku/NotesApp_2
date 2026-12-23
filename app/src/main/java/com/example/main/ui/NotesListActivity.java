@@ -41,7 +41,6 @@ public class NotesListActivity extends AppCompatActivity {
                 noteDao.insertNote(note);
             });
         }
-        // Обновление списка после завершения всех задач
         executors.diskIO().execute(() -> {
             try { Thread.sleep(500); } catch (InterruptedException ignored) {}
             executors.mainThread().execute(this::loadNotes);
@@ -95,7 +94,6 @@ public class NotesListActivity extends AppCompatActivity {
         });
     }
 
-    // --- Adapter ---
     interface OnNoteClickListener {
         void onNoteClick(Note note);
     }
